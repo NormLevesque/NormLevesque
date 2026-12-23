@@ -28,4 +28,4 @@ Runner, bouldering beginner, dad who cooks. Twenty years in product, most recent
 
 If something here helps you, or you find a better way, open an issue. I'd love to hear it.
 
-[LinkedIn](https://www.linkedin.com/in/normlevesque)
+[LinkedIn](https://www.linkedin.com/in/normlevesque) · [Claude](https://claude.ai/u/norm-levesque)
